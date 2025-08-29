@@ -1,0 +1,26 @@
+﻿$pink_color: #F5003F;
+
+/*#region slider */
+
+.noUi-horizontal .noUi-handle {
+    background-color: $pink_color;
+}
+
+.noUi-connect {
+    background-color: $pink_color;
+}
+
+.noUi-horizontal .noUi-handle:hover {
+    -moz-box-shadow: 0 0 10px 0 $pink_color !important;
+    -webkit-box-shadow: 0 0 10px 0 $pink_color !important;
+    box-shadow: 0 0 10px 0 $pink_color !important;
+}
+/*#endregion */
+
+
+
+
+[type="checkbox"]:checked + label:before {
+    border-right: 2px solid $pink_color !important;
+    border-bottom: 2px solid $pink_color !important;
+}

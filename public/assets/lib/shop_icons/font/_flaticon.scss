@@ -1,0 +1,135 @@
+    /*
+    Flaticon icon font: Flaticon
+    Creation date: 05/05/2016 05:19
+    */
+
+    @font-face {
+  font-family: "Flaticon";
+  src: url("./Flaticon.eot");
+  src: url("./Flaticon.eot?#iefix") format("embedded-opentype"),
+       url("./Flaticon.woff") format("woff"),
+       url("./Flaticon.ttf") format("truetype"),
+       url("./Flaticon.svg#Flaticon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  @font-face {
+    font-family: "Flaticon";
+    src: url("./Flaticon.svg#Flaticon") format("svg");
+  }
+}
+
+    .fi:before{
+        display: inline-block;
+  font-family: "Flaticon";
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  line-height: 1;
+  text-decoration: inherit;
+  text-rendering: optimizeLegibility;
+  text-transform: none;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  font-smoothing: antialiased;
+    }
+
+    .flaticon-24-hours-delivery:before { content: "\f100"; }
+.flaticon-add-contact:before { content: "\f101"; }
+.flaticon-add-user:before { content: "\f102"; }
+.flaticon-bag:before { content: "\f103"; }
+.flaticon-calendar:before { content: "\f104"; }
+.flaticon-cart-of-ecommerce:before { content: "\f105"; }
+.flaticon-checked:before { content: "\f106"; }
+.flaticon-clock:before { content: "\f107"; }
+.flaticon-commerce:before { content: "\f108"; }
+.flaticon-commerce-1:before { content: "\f109"; }
+.flaticon-commerce-2:before { content: "\f10a"; }
+.flaticon-commerce-3:before { content: "\f10b"; }
+.flaticon-computer:before { content: "\f10c"; }
+.flaticon-delivery:before { content: "\f10d"; }
+.flaticon-delivery-1:before { content: "\f10e"; }
+.flaticon-favorite:before { content: "\f10f"; }
+.flaticon-list:before { content: "\f110"; }
+.flaticon-login:before { content: "\f111"; }
+.flaticon-login-square-arrow-button-outline:before { content: "\f112"; }
+.flaticon-magnifying-glass-browser:before { content: "\f113"; }
+.flaticon-man:before { content: "\f114"; }
+.flaticon-medal:before { content: "\f115"; }
+.flaticon-megaphone:before { content: "\f116"; }
+.flaticon-parcel:before { content: "\f117"; }
+.flaticon-price-tag:before { content: "\f118"; }
+.flaticon-repair-tools:before { content: "\f119"; }
+.flaticon-sales:before { content: "\f11a"; }
+.flaticon-shopping-bag:before { content: "\f11b"; }
+.flaticon-shopping-bag-1:before { content: "\f11c"; }
+.flaticon-shopping-cart:before { content: "\f11d"; }
+.flaticon-shopping-cart-2:before { content: "\f11e"; }
+.flaticon-shopping-cart-3:before { content: "\f11f"; }
+.flaticon-shopping-cart-4:before { content: "\f120"; }
+.flaticon-shopping-cart-5:before { content: "\f121"; }
+.flaticon-shopping-cart-6:before { content: "\f122"; }
+.flaticon-shopping-purse-icon:before { content: "\f123"; }
+.flaticon-sign:before { content: "\f124"; }
+.flaticon-sign-1:before { content: "\f125"; }
+.flaticon-sign-2:before { content: "\f126"; }
+.flaticon-smartphone:before { content: "\f127"; }
+.flaticon-tag:before { content: "\f128"; }
+.flaticon-tag-1:before { content: "\f129"; }
+.flaticon-tag-2:before { content: "\f12a"; }
+.flaticon-tap:before { content: "\f12b"; }
+.flaticon-telephone:before { content: "\f12c"; }
+.flaticon-time:before { content: "\f12d"; }
+.flaticon-truck:before { content: "\f12e"; }
+.flaticon-user-login-button:before { content: "\f12f"; }
+    
+    $font-Flaticon-24-hours-delivery: "\f100";
+    $font-Flaticon-add-contact: "\f101";
+    $font-Flaticon-add-user: "\f102";
+    $font-Flaticon-bag: "\f103";
+    $font-Flaticon-calendar: "\f104";
+    $font-Flaticon-cart-of-ecommerce: "\f105";
+    $font-Flaticon-checked: "\f106";
+    $font-Flaticon-clock: "\f107";
+    $font-Flaticon-commerce: "\f108";
+    $font-Flaticon-commerce-1: "\f109";
+    $font-Flaticon-commerce-2: "\f10a";
+    $font-Flaticon-commerce-3: "\f10b";
+    $font-Flaticon-computer: "\f10c";
+    $font-Flaticon-delivery: "\f10d";
+    $font-Flaticon-delivery-1: "\f10e";
+    $font-Flaticon-favorite: "\f10f";
+    $font-Flaticon-list: "\f110";
+    $font-Flaticon-login: "\f111";
+    $font-Flaticon-login-square-arrow-button-outline: "\f112";
+    $font-Flaticon-magnifying-glass-browser: "\f113";
+    $font-Flaticon-man: "\f114";
+    $font-Flaticon-medal: "\f115";
+    $font-Flaticon-megaphone: "\f116";
+    $font-Flaticon-parcel: "\f117";
+    $font-Flaticon-price-tag: "\f118";
+    $font-Flaticon-repair-tools: "\f119";
+    $font-Flaticon-sales: "\f11a";
+    $font-Flaticon-shopping-bag: "\f11b";
+    $font-Flaticon-shopping-bag-1: "\f11c";
+    $font-Flaticon-shopping-cart: "\f11d";
+    $font-Flaticon-shopping-cart-2: "\f11e";
+    $font-Flaticon-shopping-cart-3: "\f11f";
+    $font-Flaticon-shopping-cart-4: "\f120";
+    $font-Flaticon-shopping-cart-5: "\f121";
+    $font-Flaticon-shopping-cart-6: "\f122";
+    $font-Flaticon-shopping-purse-icon: "\f123";
+    $font-Flaticon-sign: "\f124";
+    $font-Flaticon-sign-1: "\f125";
+    $font-Flaticon-sign-2: "\f126";
+    $font-Flaticon-smartphone: "\f127";
+    $font-Flaticon-tag: "\f128";
+    $font-Flaticon-tag-1: "\f129";
+    $font-Flaticon-tag-2: "\f12a";
+    $font-Flaticon-tap: "\f12b";
+    $font-Flaticon-telephone: "\f12c";
+    $font-Flaticon-time: "\f12d";
+    $font-Flaticon-truck: "\f12e";
+    $font-Flaticon-user-login-button: "\f12f";
